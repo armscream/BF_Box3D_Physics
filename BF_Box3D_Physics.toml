@@ -1,11 +1,11 @@
 api_version = 1
-name = "Box3D_Physics"
+name = "BF_Box3D_Physics"
 component_kind = "Module"
 type = "Physics"
 version = { major = 0, minor = 0, patch = 1 }
 author = "armscream"
-description = "Box3D for Bifrost Engine, stubb module."
-flags = ["Runtime"]
+description = "Box3D rigid-body world and AABB provider."
+flags = ["Runtime", "Provides_Service"]
 capabilities = ["Physics"]
 dependency_count = 1
 
